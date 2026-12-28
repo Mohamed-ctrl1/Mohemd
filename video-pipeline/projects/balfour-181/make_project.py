@@ -96,7 +96,7 @@ un_vote doc_181
 british_guard british_troops
 map_partition
 map_jerusalem
-bengurion un_arab
+jerusalem_celebrates un_arab
 war48
 state48
 state48

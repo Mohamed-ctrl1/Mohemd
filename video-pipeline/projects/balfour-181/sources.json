@@ -50,8 +50,8 @@
   },
   "jerusalem_street": {
    "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666a.mp4",
-   "start": 191,
-   "seconds": 10,
+   "start": 193.2,
+   "seconds": 8,
    "crop": [
     0.06,
     0.74
@@ -140,7 +140,7 @@
     0.07,
     0.7
    ],
-   "caption": "الجمعية العامة للأمم المتحدة، 1947",
+   "caption": "الجمعية العامة للأمم المتحدة، لقطات أرشيفية",
    "naid": "400240774",
    "title": "UN General Assembly, 4th Day"
   },
@@ -152,7 +152,7 @@
     0.07,
     0.7
    ],
-   "caption": "الجمعية العامة للأمم المتحدة، 1947",
+   "caption": "الأمم المتحدة تناقش قضية فلسطين، لقطات أرشيفية",
    "naid": "353749064",
    "title": "UN on Palestine / Aleman at West Point / Aleman Leaves for Home"
   },
@@ -164,7 +164,7 @@
     0.1,
     0.74
    ],
-   "caption": "الأمم المتحدة تناقش قضية فلسطين، 1947",
+   "caption": "الأمم المتحدة تناقش قضية فلسطين، لقطات أرشيفية",
    "naid": "400241192",
    "title": "UN on Palestine"
   },
@@ -176,7 +176,7 @@
     0.07,
     0.7
    ],
-   "caption": "مندوب عربي في نقاش فلسطين، الأمم المتحدة 1947",
+   "caption": "الجمعية العامة تناقش قضية فلسطين، لقطات أرشيفية",
    "naid": "400240896",
    "title": "UN General Assembly, Palestine / UN General Assembly"
   },
@@ -188,19 +188,19 @@
     0.07,
     0.7
    ],
-   "caption": "احتفالات في القدس، 1947",
+   "caption": "احتفالات في القدس، لقطات أرشيفية",
    "naid": "400240938",
    "title": "Jerusalem Celebrates"
   },
-  "bengurion": {
+  "jerusalem_celebrates": {
    "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/Batch0002/un-un-5689x1.mp4",
-   "start": 126,
+   "start": 125.4,
    "seconds": 18,
    "crop": [
     0.07,
     0.7
    ],
-   "caption": "بن غوريون في القدس، 1947",
+   "caption": "احتفالات في القدس، لقطات أرشيفية",
    "naid": "400240938",
    "title": "Jerusalem Celebrates"
   },
@@ -212,14 +212,14 @@
     0.07,
     0.7
    ],
-   "caption": "آثار الحرب، 1948",
+   "caption": "مبانٍ مدمّرة، لقطات أرشيفية",
    "naid": "400241376",
    "title": "Palestine / Israel / Israel"
   },
   "western_wall": {
    "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666a.mp4",
-   "start": 143,
-   "seconds": 12,
+   "start": 141.4,
+   "seconds": 9.2,
    "crop": [
     0.06,
     0.74
@@ -284,7 +284,7 @@
     0.07,
     0.7
    ],
-   "caption": "احتفال بقيام الدولة، 1948",
+   "caption": "حشود، لقطات أرشيفية",
    "naid": "400241376",
    "title": "Palestine / Israel / Israel"
   },
@@ -314,8 +314,8 @@
   },
   "school_old": {
    "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666mnozaabb.mp4",
-   "start": 138,
-   "seconds": 22,
+   "start": 145.5,
+   "seconds": 14.5,
    "crop": [
     0.005,
     0.725

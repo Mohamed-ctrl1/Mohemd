@@ -216,6 +216,7 @@ def shot_frame(sh,t,clips):
     f=(f*(1-.6*sh_[...,None])).astype(np.uint8); f[k>127]=x[k>127]; return f
 def fnt(p,s): return ImageFont.truetype(p,s,layout_engine=ImageFont.Layout.RAQM)
 def txt(d,xy,s,f,fill,anchor="mm"):
+    s=s.replace(" (","، ").replace(")","")                      # this font has no brackets or dash
     x,y=xy; ar=any("\u0600"<=c<="\u06ff" for c in s); kw=dict(direction="rtl",language="ar") if ar else {}
     d.text((x+3,y+4),s,font=f,fill=(0,0,0,200),anchor=anchor,**kw); d.text((x,y),s,font=f,fill=fill,anchor=anchor,**kw)
 def wrap(s,f,w):
