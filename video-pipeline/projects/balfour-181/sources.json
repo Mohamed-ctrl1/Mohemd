@@ -1,0 +1,471 @@
+{
+ "clips": {
+  "jerusalem_old": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666a.mp4",
+   "start": 66.5,
+   "seconds": 9,
+   "crop": [
+    0.06,
+    0.74
+   ],
+   "caption": "القدس، 1938",
+   "naid": "124450979",
+   "title": "Palestine"
+  },
+  "jaffa_old": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666g.mp4",
+   "start": 94,
+   "seconds": 18,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "ميناء يافا، 1938",
+   "naid": "124450989",
+   "title": "Palestine"
+  },
+  "village": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666bcdhi.mp4",
+   "start": 252,
+   "seconds": 24,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "نابلس، 1938",
+   "naid": "124450982",
+   "title": "Palestine"
+  },
+  "market": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666a.mp4",
+   "start": 164,
+   "seconds": 16,
+   "crop": [
+    0.06,
+    0.74
+   ],
+   "caption": "أسواق القدس، 1938",
+   "naid": "124450979",
+   "title": "Palestine"
+  },
+  "jerusalem_street": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666a.mp4",
+   "start": 191,
+   "seconds": 10,
+   "crop": [
+    0.06,
+    0.74
+   ],
+   "caption": "باب الخليل في القدس، 1938",
+   "naid": "124450979",
+   "title": "Palestine"
+  },
+  "league": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/un-un-5272x1.mp4",
+   "start": 272,
+   "seconds": 28,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "عصبة الأمم، جنيف، لقطات أرشيفية",
+   "naid": "353747922",
+   "title": "Last Meeting of the League of Nations"
+  },
+  "league_ext": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/un-un-5272x1.mp4",
+   "start": 178,
+   "seconds": 16,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "مقر عصبة الأمم، جنيف، لقطات أرشيفية",
+   "naid": "353747922",
+   "title": "Last Meeting of the League of Nations"
+  },
+  "british_troops": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666ddff.mp4",
+   "start": 13,
+   "seconds": 18,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "قوات بريطانية في فلسطين، 1938",
+   "naid": "124451064",
+   "title": "Palestine"
+  },
+  "british_guard": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666a.mp4",
+   "start": 118,
+   "seconds": 15,
+   "crop": [
+    0.06,
+    0.74
+   ],
+   "caption": "جنود بريطانيون في القدس، 1938",
+   "naid": "124450979",
+   "title": "Palestine"
+  },
+  "british_police": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666a.mp4",
+   "start": 31,
+   "seconds": 14,
+   "crop": [
+    0.06,
+    0.74
+   ],
+   "caption": "حرس دار الحكومة، القدس 1938",
+   "naid": "124450979",
+   "title": "Palestine"
+  },
+  "jordan_river": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666bcdhi.mp4",
+   "start": 480,
+   "seconds": 20,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "جسر أللنبي على نهر الأردن، 1938",
+   "naid": "124450982",
+   "title": "Palestine"
+  },
+  "un_building": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/Batch0002/un-un-5641x4.mp4",
+   "start": 88,
+   "seconds": 16,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "الجمعية العامة للأمم المتحدة، 1947",
+   "naid": "400240774",
+   "title": "UN General Assembly, 4th Day"
+  },
+  "un_vote": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/un-un-5548x2_7_9.mp4",
+   "start": 124,
+   "seconds": 28,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "الجمعية العامة للأمم المتحدة، 1947",
+   "naid": "353749064",
+   "title": "UN on Palestine / Aleman at West Point / Aleman Leaves for Home"
+  },
+  "un_palestine": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/Batch0002/un-un-5751x2.mp4",
+   "start": 28,
+   "seconds": 30,
+   "crop": [
+    0.1,
+    0.74
+   ],
+   "caption": "الأمم المتحدة تناقش قضية فلسطين، 1947",
+   "naid": "400241192",
+   "title": "UN on Palestine"
+  },
+  "un_arab": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/Batch0002/un-un-5678x3_4.mp4",
+   "start": 322,
+   "seconds": 20,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "مندوب عربي في نقاش فلسطين، الأمم المتحدة 1947",
+   "naid": "400240896",
+   "title": "UN General Assembly, Palestine / UN General Assembly"
+  },
+  "celebrate": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/Batch0002/un-un-5689x1.mp4",
+   "start": 40,
+   "seconds": 28,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "احتفالات في القدس، 1947",
+   "naid": "400240938",
+   "title": "Jerusalem Celebrates"
+  },
+  "bengurion": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/Batch0002/un-un-5689x1.mp4",
+   "start": 126,
+   "seconds": 18,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "بن غوريون في القدس، 1947",
+   "naid": "400240938",
+   "title": "Jerusalem Celebrates"
+  },
+  "war48": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/Batch0002/un-un-5894x4_6_7.mp4",
+   "start": 178,
+   "seconds": 28,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "آثار الحرب، 1948",
+   "naid": "400241376",
+   "title": "Palestine / Israel / Israel"
+  },
+  "western_wall": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666a.mp4",
+   "start": 143,
+   "seconds": 12,
+   "crop": [
+    0.06,
+    0.74
+   ],
+   "caption": "حائط البراق - الحائط الغربي، 1938",
+   "naid": "124450979",
+   "title": "Palestine"
+  },
+  "immigrants": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666e.mp4",
+   "start": 286,
+   "seconds": 28,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "ميناء حيفا، 1938",
+   "naid": "124450987",
+   "title": "Palestine"
+  },
+  "immigrants2": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666e.mp4",
+   "start": 178,
+   "seconds": 12,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "مهاجرون على متن سفينة، حيفا 1938",
+   "naid": "124450987",
+   "title": "Palestine"
+  },
+  "telaviv_old": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666f.mp4",
+   "start": 288,
+   "seconds": 14,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "تل أبيب، 1938",
+   "naid": "124450988",
+   "title": "Palestine"
+  },
+  "building": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666f.mp4",
+   "start": 504,
+   "seconds": 20,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "أعمال بناء، تل أبيب 1938",
+   "naid": "124450988",
+   "title": "Palestine"
+  },
+  "state48": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/Batch0002/un-un-5894x4_6_7.mp4",
+   "start": 15,
+   "seconds": 26,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "احتفال بقيام الدولة، 1948",
+   "naid": "400241376",
+   "title": "Palestine / Israel / Israel"
+  },
+  "queue": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666f.mp4",
+   "start": 124,
+   "seconds": 20,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "تل أبيب، 1938",
+   "naid": "124450988",
+   "title": "Palestine"
+  },
+  "meeting": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666mnozaabb.mp4",
+   "start": 398,
+   "seconds": 24,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "اجتماع، 1938",
+   "naid": "124451056",
+   "title": "Palestine"
+  },
+  "school_old": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666mnozaabb.mp4",
+   "start": 138,
+   "seconds": 22,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "طلاب في بن شيمن، 1938",
+   "naid": "124451056",
+   "title": "Palestine"
+  },
+  "arab_men": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666bcdhi.mp4",
+   "start": 312,
+   "seconds": 20,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "نابلس، 1938",
+   "naid": "124450982",
+   "title": "Palestine"
+  },
+  "arab_mayor": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666bcdhi.mp4",
+   "start": 222,
+   "seconds": 20,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "رئيس بلدية يافا، 1938",
+   "naid": "124450982",
+   "title": "Palestine"
+  },
+  "arab_town": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666bcdhi.mp4",
+   "start": 415,
+   "seconds": 20,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "سوق عربي، 1938",
+   "naid": "124450982",
+   "title": "Palestine"
+  },
+  "dome": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666ddff.mp4",
+   "start": 398,
+   "seconds": 28,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "المسجد الأقصى وقبة الصخرة، 1938",
+   "naid": "124451064",
+   "title": "Palestine"
+  },
+  "church": {
+   "url": "https://catalog.archives.gov/medialz/mopix/un/OUTTAKES/un-un-5532x1.mp4",
+   "start": 284,
+   "seconds": 16,
+   "crop": [
+    0.07,
+    0.7
+   ],
+   "caption": "كنائس القدس، لقطات أرشيفية",
+   "naid": "353749022",
+   "title": "Palm Sunday, Holy Land"
+  },
+  "farming": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666t.mp4",
+   "start": 62,
+   "seconds": 20,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "زراعة الأرض، 1938",
+   "naid": "124451060",
+   "title": "Palestine"
+  },
+  "oranges": {
+   "url": "https://catalog.archives.gov/medialz/mopix/MT/MT-MTT/02/mt-mtt-666t.mp4",
+   "start": 202,
+   "seconds": 24,
+   "crop": [
+    0.005,
+    0.725
+   ],
+   "caption": "قطف البرتقال، 1938",
+   "naid": "124451060",
+   "title": "Palestine"
+  }
+ },
+ "photos": {
+  "london": {
+   "url": "https://catalog.archives.gov/medialz/stillpix/111-sc/111-SC-016567_28-0678M.TIF",
+   "box": [
+    0.02,
+    0.0,
+    0.96,
+    0.97
+   ],
+   "caption": "لندن، 1917",
+   "naid": "530734",
+   "title": "American troops on way to the front march thru London amid the plaudits of the multitudes, crossing Westminster Bridge. "
+  },
+  "balfour": {
+   "url": "https://catalog.archives.gov/medialz/stillpix/111-sc/Box514/111-SC-63132.jpg",
+   "box": [
+    0.723,
+    0.085,
+    0.215,
+    0.45
+   ],
+   "caption": "بلفور في باريس، 1919",
+   "naid": "86730997",
+   "title": "Hon. A.J. Balfour, member of the English Pease Commission to negotiate peace.  Paris,  France"
+  },
+  "balfour2": {
+   "url": "https://catalog.archives.gov/medialz/stillpix/111-sc/Batch0024/Box698/111-SC-89389-ac.jpg",
+   "box": [
+    0.437,
+    0.075,
+    0.325,
+    0.86
+   ],
+   "caption": "آرثر جيمس بلفور",
+   "naid": "494088722",
+   "title": "Mr. A. J. Balfour, First Lord of Admiralty"
+  },
+  "balfour3": {
+   "url": "https://catalog.archives.gov/medialz/stillpix/111-sc/Box496/111-SC-61134.jpg",
+   "box": [
+    0.715,
+    0.065,
+    0.235,
+    0.46
+   ],
+   "caption": "بلفور في فرنسا، 1919",
+   "naid": "86727196",
+   "title": "Hon. A. J. Balfour and Confidential Secretary leaving the Saint-Germain Chateau after the presentation of the Peace term"
+  }
+ },
+ "captions": {
+  "doc_letter": "إعادة تمثيل لنص الرسالة",
+  "doc_letter2": "إعادة تمثيل لنص الرسالة",
+  "doc_mandate": "إعادة تمثيل لغلاف الوثيقة",
+  "doc_181": "إعادة تمثيل للوثيقة",
+  "map_mandate": "خريطة توضيحية تقريبية",
+  "map_partition": "خريطة توضيحية تقريبية",
+  "map_jerusalem": "خريطة توضيحية تقريبية"
+ }
+}
